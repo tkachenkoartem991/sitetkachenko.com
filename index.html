@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Інформатика</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #1e90ff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 20px;
+      background: white;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    ul {
+      list-style: square;
+    }
+
+    button {
+      padding: 10px;
+      background: #1e90ff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Інформатика</h1>
+    <p>Світ комп’ютерів і технологій</p>
+  </header>
+
+  <nav>
+    <a href="#about">Про предмет</a>
+    <a href="#topics">Теми</a>
+    <a href="#contact">Контакти</a>
+  </nav>
+
+  <section id="about">
+    <h2>Про інформатику</h2>
+    <p>
+      Інформатика — це наука про обробку інформації за допомогою комп’ютерів.
+      Вона вивчає алгоритми, програми та роботу систем.
+    </p>
+  </section>
+
+  <section id="topics">
+    <h2>Основні теми</h2>
+    <ul>
+      <li>Алгоритми</li>
+      <li>Програмування</li>
+      <li>Комп’ютерні мережі</li>
+      <li>Бази даних</li>
+    </ul>
+
+    <button onclick="showMessage()">Натисни мене</button>
+    <p id="msg"></p>
+  </section>
+
+  <section id="contact">
+    <h2>Контакти</h2>
+    <p>Email: example@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Сайт з інформатики</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").innerText =
+        "Інформатика — це дуже цікаво! 💻";
+    }
+  </script>
+
+</body>
+</html>
